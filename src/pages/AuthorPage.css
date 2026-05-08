@@ -1,0 +1,233 @@
+/* ============================================================
+   AuthorPage Styles
+   Profile card, back navigation, and posts grid
+   ============================================================ */
+
+/* ---------- Author Page Wrapper ---------- */
+.author-page {
+  animation: fadeIn 0.4s ease both;
+}
+
+/* ---------- Back Link ---------- */
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 28px;
+  padding: 8px 16px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-color);
+  background: var(--bg-card);
+  transition: all var(--transition-base);
+}
+
+.back-link:hover {
+  color: var(--primary-400);
+  border-color: var(--border-hover);
+  background: var(--bg-card-hover);
+}
+
+/* ---------- Profile Section ---------- */
+.author-profile {
+  padding: 48px 0 0;
+}
+
+/* ---------- Profile Card ---------- */
+.profile-card {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  padding: 36px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  animation: fadeInUp 0.5s ease both;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Decorative gradient glow behind the card */
+.profile-card::before {
+  content: '';
+  position: absolute;
+  top: -1px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--gradient-primary);
+}
+
+/* ---------- Large Avatar ---------- */
+.profile-avatar {
+  width: 88px;
+  height: 88px;
+  border-radius: var(--radius-full);
+  background: var(--gradient-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: 800;
+  color: white;
+  flex-shrink: 0;
+  letter-spacing: 1px;
+  box-shadow: 0 0 30px rgba(99, 102, 241, 0.25);
+}
+
+/* ---------- Profile Info ---------- */
+.profile-info {
+  flex: 1;
+}
+
+.profile-name {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+
+.profile-bio {
+  font-size: 15px;
+  color: var(--text-secondary);
+  line-height: 1.65;
+  margin-bottom: 20px;
+  max-width: 520px;
+}
+
+/* ---------- Stats Row ---------- */
+.profile-stats {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.stat-item {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.stat-value {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--primary-400);
+}
+
+.stat-label {
+  font-size: 14px;
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+.stat-divider {
+  width: 1px;
+  height: 28px;
+  background: var(--border-color);
+}
+
+/* ---------- Author Posts Section ---------- */
+.author-posts-section {
+  padding: 40px 0 64px;
+}
+
+.author-posts-heading {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-primary);
+  animation: fadeIn 0.5s ease both;
+  animation-delay: 0.2s;
+}
+
+/* Reuse the posts-grid class from HomePage */
+.author-posts-section .posts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 24px;
+}
+
+/* ---------- Not Found State ---------- */
+.author-not-found {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  text-align: center;
+  gap: 12px;
+  animation: fadeInUp 0.5s ease both;
+}
+
+.not-found-icon {
+  font-size: 56px;
+  margin-bottom: 8px;
+}
+
+.not-found-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.not-found-desc {
+  font-size: 15px;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.back-home-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 24px;
+  border-radius: var(--radius-full);
+  background: var(--gradient-primary);
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 8px;
+  transition: all var(--transition-base);
+  box-shadow: var(--shadow-md);
+}
+
+.back-home-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-glow), var(--shadow-lg);
+  color: white;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .profile-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 32px 24px;
+    gap: 20px;
+  }
+
+  .profile-bio {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .profile-stats {
+    justify-content: center;
+  }
+
+  .profile-name {
+    font-size: 24px;
+  }
+
+  .author-profile {
+    padding: 36px 0 0;
+  }
+
+  .author-posts-section .posts-grid {
+    grid-template-columns: 1fr;
+  }
+}

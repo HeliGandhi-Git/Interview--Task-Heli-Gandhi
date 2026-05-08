@@ -1,0 +1,161 @@
+/* ============================================================
+   PostCard Component Styles
+   Glassmorphism card with hover effects & staggered animation
+   ============================================================ */
+
+/* ---------- Card Container ---------- */
+.post-card {
+  position: relative;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: all var(--transition-base);
+  animation: fadeInUp 0.5s ease both;
+}
+
+.post-card:hover {
+  background: var(--bg-card-hover);
+  border-color: var(--border-hover);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-glow), var(--shadow-lg);
+}
+
+/* ---------- Top Accent Bar ---------- */
+.post-card-accent {
+  height: 3px;
+  background: var(--gradient-primary);
+  opacity: 0;
+  transition: opacity var(--transition-base);
+}
+
+.post-card:hover .post-card-accent {
+  opacity: 1;
+}
+
+/* ---------- Card Body ---------- */
+.post-card-body {
+  padding: 24px 24px 16px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ---------- Title ---------- */
+.post-card-title {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+  transition: color var(--transition-fast);
+}
+
+.post-card:hover .post-card-title {
+  color: var(--primary-200);
+}
+
+/* ---------- Description ---------- */
+.post-card-desc {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ---------- Tags ---------- */
+.post-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 4px;
+}
+
+.tag-chip {
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  letter-spacing: 0.02em;
+  transition: transform var(--transition-fast), filter var(--transition-fast);
+}
+
+.tag-chip:hover {
+  transform: scale(1.05);
+  filter: brightness(1.2);
+}
+
+/* ---------- Card Footer (Author) ---------- */
+.post-card-footer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 24px;
+  border-top: 1px solid var(--border-color);
+}
+
+/* ---------- Author Avatar ---------- */
+.author-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-full);
+  background: var(--gradient-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: white;
+  flex-shrink: 0;
+  letter-spacing: 0.5px;
+}
+
+/* ---------- Author Link ---------- */
+.author-link {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: color var(--transition-fast);
+  position: relative;
+}
+
+.author-link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1.5px;
+  background: var(--primary-400);
+  transition: width var(--transition-base);
+}
+
+.author-link:hover {
+  color: var(--primary-400);
+}
+
+.author-link:hover::after {
+  width: 100%;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 640px) {
+  .post-card-body {
+    padding: 20px 18px 14px;
+  }
+
+  .post-card-footer {
+    padding: 14px 18px;
+  }
+
+  .post-card-title {
+    font-size: 16px;
+  }
+}

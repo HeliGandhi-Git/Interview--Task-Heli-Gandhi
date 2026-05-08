@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "title": "Getting Started with React Hooks",
+    "description": "Learn how to use React Hooks to manage state and side effects in functional components. This guide covers useState, useEffect, and custom hooks with practical examples.",
+    "tags": ["React", "Hooks", "JavaScript"],
+    "author": {
+      "name": "John Doe",
+      "avatar": "JD",
+      "bio": "Senior Frontend Developer with 8+ years of experience building scalable web applications with React and TypeScript."
+    }
+  },
+  {
+    "id": 2,
+    "title": "Understanding CSS Grid Layout",
+    "description": "A comprehensive guide to CSS Grid Layout. Master two-dimensional layouts with grid-template-rows, grid-template-columns, and grid-area properties.",
+    "tags": ["CSS", "Layout", "Web Design"],
+    "author": {
+      "name": "Jane Smith",
+      "avatar": "JS",
+      "bio": "UI/UX Designer and CSS enthusiast who loves crafting beautiful, responsive web interfaces."
+    }
+  },
+  {
+    "id": 3,
+    "title": "Node.js REST API Best Practices",
+    "description": "Explore best practices for building RESTful APIs with Node.js and Express. Covers routing, middleware, error handling, and authentication patterns.",
+    "tags": ["Node.js", "API", "Backend"],
+    "author": {
+      "name": "John Doe",
+      "avatar": "JD",
+      "bio": "Senior Frontend Developer with 8+ years of experience building scalable web applications with React and TypeScript."
+    }
+  },
+  {
+    "id": 4,
+    "title": "Introduction to TypeScript",
+    "description": "TypeScript adds static type checking to JavaScript. Learn about interfaces, generics, type guards, and how TypeScript improves code quality and developer experience.",
+    "tags": ["TypeScript", "JavaScript", "Programming"],
+    "author": {
+      "name": "Alice Johnson",
+      "avatar": "AJ",
+      "bio": "Full-stack developer passionate about type-safe code and modern JavaScript tooling."
+    }
+  },
+  {
+    "id": 5,
+    "title": "Mastering Flexbox in CSS",
+    "description": "Dive deep into CSS Flexbox and learn how to create flexible, responsive layouts. Understand flex-direction, justify-content, align-items and more.",
+    "tags": ["CSS", "Flexbox", "Responsive"],
+    "author": {
+      "name": "Jane Smith",
+      "avatar": "JS",
+      "bio": "UI/UX Designer and CSS enthusiast who loves crafting beautiful, responsive web interfaces."
+    }
+  },
+  {
+    "id": 6,
+    "title": "State Management with Redux Toolkit",
+    "description": "Redux Toolkit simplifies Redux development. Learn how to create slices, use createAsyncThunk for API calls, and structure your store efficiently.",
+    "tags": ["React", "Redux", "State Management"],
+    "author": {
+      "name": "Bob Williams",
+      "avatar": "BW",
+      "bio": "React architect who specializes in large-scale application state management and performance optimization."
+    }
+  },
+  {
+    "id": 7,
+    "title": "Building Responsive Web Designs",
+    "description": "Learn the fundamentals of responsive web design including media queries, fluid grids, flexible images, and mobile-first development strategies.",
+    "tags": ["Responsive", "Web Design", "CSS"],
+    "author": {
+      "name": "Jane Smith",
+      "avatar": "JS",
+      "bio": "UI/UX Designer and CSS enthusiast who loves crafting beautiful, responsive web interfaces."
+    }
+  },
+  {
+    "id": 8,
+    "title": "JavaScript ES6+ Features You Should Know",
+    "description": "Explore modern JavaScript features including destructuring, spread operators, template literals, arrow functions, async/await, and optional chaining.",
+    "tags": ["JavaScript", "ES6", "Programming"],
+    "author": {
+      "name": "Alice Johnson",
+      "avatar": "AJ",
+      "bio": "Full-stack developer passionate about type-safe code and modern JavaScript tooling."
+    }
+  },
+  {
+    "id": 9,
+    "title": "React Router v6 Complete Guide",
+    "description": "Navigate through React Router v6 with this complete guide. Learn about nested routes, dynamic parameters, loaders, and the new data API.",
+    "tags": ["React", "Routing", "SPA"],
+    "author": {
+      "name": "John Doe",
+      "avatar": "JD",
+      "bio": "Senior Frontend Developer with 8+ years of experience building scalable web applications with React and TypeScript."
+    }
+  },
+  {
+    "id": 10,
+    "title": "Git Workflow for Teams",
+    "description": "Establish an effective Git workflow for your development team. Covers branching strategies, pull requests, code reviews, and CI/CD integration.",
+    "tags": ["Git", "DevOps", "Collaboration"],
+    "author": {
+      "name": "Bob Williams",
+      "avatar": "BW",
+      "bio": "React architect who specializes in large-scale application state management and performance optimization."
+    }
+  },
+  {
+    "id": 11,
+    "title": "Testing React Components with Jest",
+    "description": "Write robust tests for your React components using Jest and React Testing Library. Covers unit tests, integration tests, and snapshot testing.",
+    "tags": ["React", "Testing", "Jest"],
+    "author": {
+      "name": "Alice Johnson",
+      "avatar": "AJ",
+      "bio": "Full-stack developer passionate about type-safe code and modern JavaScript tooling."
+    }
+  },
+  {
+    "id": 12,
+    "title": "Web Performance Optimization Techniques",
+    "description": "Optimize your web application performance with lazy loading, code splitting, image optimization, caching strategies, and Core Web Vitals improvements.",
+    "tags": ["Performance", "Web Dev", "Optimization"],
+    "author": {
+      "name": "Bob Williams",
+      "avatar": "BW",
+      "bio": "React architect who specializes in large-scale application state management and performance optimization."
+    }
+  }
+]
